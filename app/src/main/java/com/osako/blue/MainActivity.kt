@@ -82,7 +82,7 @@ class MainActivity : Activity() {
         addGap(root, 18)
         val search = EditText(this).apply {
             hint = t(1); setHintTextColor(Color.rgb(151, 179, 205)); setTextColor(Color.WHITE)
-            textSize = 14f; singleLine = true; setPadding(18, 10, 18, 10)
+            textSize = 14f; setSingleLine(true); setPadding(18, 10, 18, 10)
             background = rounded(panel2, 30f, Color.rgb(45, 89, 130))
         }
         root.addView(search, LinearLayout.LayoutParams(-1, 52))
